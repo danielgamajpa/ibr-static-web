@@ -98,9 +98,8 @@ const Index = () => (
           </div>
 
           <div className="space-y-4">
-            <p className="text-primary/80 text-xs uppercase tracking-[0.24em] md:text-sm">Igreja Batista Reformada · IBR</p>
             <h1 className="font-display text-5xl font-bold leading-[1.06] tracking-tight text-primary md:text-7xl">
-              Um lugar para amar a Deus e as pessoas
+              Igreja Batista Reformada
             </h1>
             <p className="mx-auto max-w-3xl font-display text-lg italic tracking-wide text-primary/90 md:text-2xl">
               a ponto de nos tornarmos família.
