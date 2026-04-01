@@ -32,7 +32,7 @@ const schedule = [
     summary: "Manhã de formação bíblica e noite de celebração comunitária.",
     items: [
       "Escola Bíblica Dominical — Didaquê e Adolescentes pela manhã",
-      "Culto de Celebração pela manhã",
+      "Culto de Celebração às 10h",
       "Culto de Celebração às 18h",
     ],
   },
@@ -98,8 +98,12 @@ const Index = () => (
           </div>
 
           <h1 className="font-display text-5xl font-bold leading-[1.06] tracking-tight text-primary md:text-7xl">
-            Igreja Batista Reformada
+            Igreja Batista <br /> Reformada
           </h1>
+
+          <p className="mx-auto max-w-3xl font-display text-lg italic tracking-wide text-primary/90 md:text-2xl">
+            Amar a Deus, Amar as Pessoas e Ser Uma Família
+          </p>
 
           <div className="flex flex-col items-center justify-center gap-4 pt-2 sm:flex-row">
             <Button asChild size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
