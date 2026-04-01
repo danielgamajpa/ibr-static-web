@@ -122,17 +122,6 @@ const Index = () => (
             </Button>
           </div>
 
-          <div className="mx-auto grid max-w-3xl grid-cols-1 gap-3 pt-6 text-left md:grid-cols-3">
-            {[
-              "Pregação expositiva e teologia reformada",
-              "Comunhão intencional entre gerações",
-              "Serviço cristão vivido como família",
-            ].map((item) => (
-              <div key={item} className="rounded-lg border border-primary/15 bg-background/20 px-4 py-3 backdrop-blur-sm">
-                <p className="text-sm text-primary/90">{item}</p>
-              </div>
-            ))}
-          </div>
         </motion.div>
       </div>
 

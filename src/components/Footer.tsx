@@ -35,9 +35,9 @@ const Footer = () => (
           <h4 className="font-display text-sm font-semibold text-foreground">Contato</h4>
           <div className="space-y-2 text-sm text-muted-foreground">
             <p>contato@ibr.org.br</p>
-            <p>(11) 99999-0000</p>
-            <p>São Paulo, SP — Brasil</p>
-            <p>Culto de Celebração aos domingos e sextas-feiras</p>
+            <p>(83) 98606-2139 / (83) 3245-2139</p>
+            <p>João Pessoa - PB</p>
+            <p>Culto de Celebração aos Domingos</p>
           </div>
         </div>
       </div>
