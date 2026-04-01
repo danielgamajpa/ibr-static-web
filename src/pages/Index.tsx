@@ -98,9 +98,8 @@ const Index = () => (
           </div>
 
           <div className="space-y-4">
-            <p className="text-primary/80 text-xs uppercase tracking-[0.24em] md:text-sm">Igreja Batista Reformada · IBR</p>
             <h1 className="font-display text-5xl font-bold leading-[1.06] tracking-tight text-primary md:text-7xl">
-              Um lugar para amar a Deus e as pessoas
+              Igreja Batista Reformada
             </h1>
             <p className="mx-auto max-w-3xl font-display text-lg italic tracking-wide text-primary/90 md:text-2xl">
               a ponto de nos tornarmos família.
@@ -123,17 +122,6 @@ const Index = () => (
             </Button>
           </div>
 
-          <div className="mx-auto grid max-w-3xl grid-cols-1 gap-3 pt-6 text-left md:grid-cols-3">
-            {[
-              "Pregação expositiva e teologia reformada",
-              "Comunhão intencional entre gerações",
-              "Serviço cristão vivido como família",
-            ].map((item) => (
-              <div key={item} className="rounded-lg border border-primary/15 bg-background/20 px-4 py-3 backdrop-blur-sm">
-                <p className="text-sm text-primary/90">{item}</p>
-              </div>
-            ))}
-          </div>
         </motion.div>
       </div>
 
