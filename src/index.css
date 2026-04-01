@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 94 14% 28%;
+    --foreground: 0 0% 96%;
+
+    --card: 94 14% 24%;
+    --card-foreground: 0 0% 96%;
+
+    --popover: 94 14% 22%;
+    --popover-foreground: 0 0% 96%;
+
+    --primary: 0 0% 100%;
+    --primary-foreground: 94 14% 28%;
+
+    --secondary: 94 12% 22%;
+    --secondary-foreground: 0 0% 92%;
+
+    --muted: 94 10% 20%;
+    --muted-foreground: 90 6% 68%;
+
+    --accent: 40 30% 72%;
+    --accent-foreground: 94 14% 14%;
+
+    --surface: 60 10% 97%;
+    --surface-foreground: 100 8% 12%;
+
+    --hero-overlay: 0 0% 0%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 94 10% 34%;
+    --input: 94 10% 34%;
+    --ring: 40 30% 72%;
+
+    --radius: 0.5rem;
+
+    --olive: 94 12% 35%;
+    --olive-light: 94 8% 88%;
+    --charcoal: 100 8% 12%;
+    --charcoal-light: 100 4% 30%;
+
+    --sidebar-background: 94 14% 14%;
+    --sidebar-foreground: 90 8% 92%;
+    --sidebar-primary: 40 30% 72%;
+    --sidebar-primary-foreground: 94 14% 14%;
+    --sidebar-accent: 94 12% 20%;
+    --sidebar-accent-foreground: 90 8% 92%;
+    --sidebar-border: 94 10% 22%;
+    --sidebar-ring: 40 30% 72%;
+  }
+
+  .dark {
+    --background: 94 14% 12%;
+    --foreground: 90 8% 92%;
+
+    --card: 94 14% 16%;
+    --card-foreground: 90 8% 92%;
+
+    --popover: 94 14% 14%;
+    --popover-foreground: 90 8% 92%;
+
+    --primary: 90 8% 92%;
+    --primary-foreground: 94 14% 12%;
+
+    --secondary: 94 12% 18%;
+    --secondary-foreground: 90 8% 92%;
+
+    --muted: 94 10% 16%;
+    --muted-foreground: 90 6% 55%;
+
+    --accent: 40 30% 65%;
+    --accent-foreground: 94 14% 10%;
+
+    --surface: 94 12% 18%;
+    --surface-foreground: 90 8% 92%;
+
+    --hero-overlay: 0 0% 0%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 94 10% 22%;
+    --input: 94 10% 22%;
+    --ring: 40 30% 65%;
+
+    --sidebar-background: 94 14% 8%;
+    --sidebar-foreground: 90 8% 92%;
+    --sidebar-primary: 40 30% 65%;
+    --sidebar-primary-foreground: 94 14% 8%;
+    --sidebar-accent: 94 12% 14%;
+    --sidebar-accent-foreground: 90 8% 92%;
+    --sidebar-border: 94 10% 16%;
+    --sidebar-ring: 40 30% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@keyframes hero-gradient {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.hero-animated-bg {
+  background: linear-gradient(
+    -45deg,
+    hsl(94 12% 35% / 0.06),
+    hsl(60 10% 97%),
+    hsl(94 8% 88% / 0.3),
+    hsl(60 10% 97%),
+    hsl(94 12% 35% / 0.08)
+  );
+  background-size: 400% 400%;
+  animation: hero-gradient 16s ease infinite;
+}
