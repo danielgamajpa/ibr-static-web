@@ -97,18 +97,9 @@ const Index = () => (
             <LogoIcon className="h-16 w-auto" />
           </div>
 
-          <div className="space-y-4">
-            <h1 className="font-display text-5xl font-bold leading-[1.06] tracking-tight text-primary md:text-7xl">
-              Igreja Batista Reformada
-            </h1>
-            <p className="mx-auto max-w-3xl font-display text-lg italic tracking-wide text-primary/90 md:text-2xl">
-              a ponto de nos tornarmos família.
-            </p>
-          </div>
-
-          <p className="mx-auto max-w-2xl text-sm leading-relaxed text-primary/80 md:text-base">
-            Uma comunidade reformada, acolhedora e centrada em Cristo, onde a Palavra é proclamada com fidelidade e a comunhão é vivida com graça.
-          </p>
+          <h1 className="font-display text-5xl font-bold leading-[1.06] tracking-tight text-primary md:text-7xl">
+            Igreja Batista Reformada
+          </h1>
 
           <div className="flex flex-col items-center justify-center gap-4 pt-2 sm:flex-row">
             <Button asChild size="lg" className="gap-2 bg-accent text-accent-foreground hover:bg-accent/90">
