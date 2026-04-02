@@ -15,6 +15,7 @@ name: Deploy web app to Azure Static Web Apps
 on:
   push:
     branches: [ "release" ]
+    branches-ignore: [ "main" ]
   pull_request:
     types: [opened, synchronize, reopened, closed]
     branches: [ "release" ]
