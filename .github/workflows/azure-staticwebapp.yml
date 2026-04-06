@@ -25,7 +25,8 @@ env:
   API_LOCATION: "api" # location of your api source code - optional
   APP_ARTIFACT_LOCATION: "dist" # location of client code build output
   AZURE_STATIC_WEB_APPS_API_TOKEN: ${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN }} # secret containing deployment token for your static web app
-
+  VITE_YOUTUBE_API_KEY: ${{ secrets.VITE_YOUTUBE_API_KEY }}
+  VITE_YOUTUBE_CHANNEL_ID: ${{ env.VITE_YOUTUBE_CHANNEL_ID }}
 permissions:
   contents: read
 
