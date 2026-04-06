@@ -314,9 +314,9 @@ const Index = () => {
                 </div>
                 <div className="space-y-4">
                   {[
-                    "Destaque automático para o vídeo ao vivo quando houver transmissão.",
-                    "Cartões com hover elegante, sobreposição de play e tipografia refinada.",
-                    "Leitura visual inspirada em feed dinâmico do canal institucional.",
+                    "Pregações expositivas direto do canal @ibreformada no YouTube.",
+                    "Transmissões ao vivo dos cultos de domingo e sexta-feira.",
+                    "Séries bíblicas, estudos e mensagens especiais disponíveis gratuitamente."
                   ].map((item) => (
                     <div key={item} className="flex gap-3">
                       <div className="mt-1 h-2.5 w-2.5 shrink-0 rounded-full bg-accent" />
@@ -366,7 +366,15 @@ const Index = () => {
                     <h3 className="font-display text-xl leading-snug text-foreground transition-colors group-hover:text-accent line-clamp-2">
                       {video.title}
                     </h3>
-                    <p className="text-sm text-muted-foreground">{video.publishedAt}</p>
+                    <div className="flex items-center justify-between">
+                      <p className="text-sm text-muted-foreground">{video.publishedAt}</p>
+                      {video.duration && (
+                        <span className="flex items-center gap-1 rounded-md bg-secondary px-2 py-0.5 text-xs text-muted-foreground">
+                          <Clock3 size={12} />
+                          {video.duration}
+                        </span>
+                      )}
+                    </div>
                   </CardContent>
                 </Card>
               </motion.a>
