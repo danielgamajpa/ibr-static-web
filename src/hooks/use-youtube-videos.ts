@@ -27,6 +27,9 @@ export function useYoutubeVideos(maxResults = 4) {
     const apiKey = import.meta.env.VITE_YOUTUBE_API_KEY;
     const channelId = import.meta.env.VITE_YOUTUBE_CHANNEL_ID;
 
+    console.log("YouTube API Key:", apiKey ? "✓ Configured" : "✗ Missing");
+    console.log("YouTube Channel ID:", channelId ? "✓ Configured" : "✗ Missing");
+    
     if (!apiKey || !channelId) {
       setError("Chave da API ou Channel ID não configurados.");
       setLoading(false);
