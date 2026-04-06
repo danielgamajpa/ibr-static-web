@@ -354,13 +354,19 @@ const Index = () => {
                 className="group"
               >
                 <Card className="h-full overflow-hidden border-border/70 bg-card/90 transition-all duration-300 group-hover:-translate-y-1 group-hover:shadow-lg">
-                  <div className="relative aspect-video overflow-hidden">
+                <div className="relative aspect-video overflow-hidden">
                     <img src={video.thumbnail} alt={video.title} className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105" />
                     <div className="absolute inset-0 flex items-center justify-center bg-background/30">
                       <div className="flex h-14 w-14 items-center justify-center rounded-full border border-primary/30 bg-background/45 text-primary backdrop-blur-sm transition-transform duration-300 group-hover:scale-105">
                         <PlayCircle size={24} />
                       </div>
                     </div>
+                    {/* ✅ Duração sobreposta no canto inferior direito */}
+                    {video.duration && (
+                      <span className="absolute bottom-2 right-2 rounded bg-background/80 px-1.5 py-0.5 text-xs font-medium text-foreground backdrop-blur-sm">
+                        {video.duration}
+                      </span>
+                    )}
                   </div>
                   <CardContent className="space-y-2 p-5">
                     <h3 className="font-display text-xl leading-snug text-foreground transition-colors group-hover:text-accent line-clamp-2">
