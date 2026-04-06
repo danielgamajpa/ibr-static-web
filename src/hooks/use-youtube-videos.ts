@@ -48,6 +48,7 @@ export function useYoutubeVideos(maxResults = 4) {
           `https://www.googleapis.com/youtube/v3/playlistItems?key=${apiKey}&playlistId=${uploadsPlaylistId}&part=snippet&maxResults=${maxResults}`
         );
         const playlistData = await playlistRes.json();
+        const playlistData = await playlistRes.json();
 
         if (!playlistData.items) throw new Error("Nenhum vídeo encontrado.");
 
