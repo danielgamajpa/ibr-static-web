@@ -7,6 +7,7 @@ import PublicLayout from "./components/PublicLayout";
 import Index from "./pages/Index";
 import Sobre from "./pages/Sobre";
 import Agenda from "./pages/Agenda";
+import Pacto from "./pages/Pacto";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +23,7 @@ const App = () => (
             <Route path="/" element={<Index />} />
             <Route path="/sobre" element={<Sobre />} />
             <Route path="/agenda" element={<Agenda />} />
+            <Route path="/pacto" element={<Pacto />} />
           </Route>
           <Route path="*" element={<NotFound />} />
         </Routes>
